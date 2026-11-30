@@ -1,0 +1,5 @@
+# Runtime dependencies. Everything (detection, recognition, expressions) runs on OpenCV,
+# so there is no TensorFlow / PyTorch to install.
+# Use the normal opencv-python package (NOT the "-headless" one) if you want the --show preview window.
+opencv-python>=4.8
+numpy>=1.24

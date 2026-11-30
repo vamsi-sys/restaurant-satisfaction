@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+venv-*/
+.venv/
+
+# Downloaded model weights (fetched by `python -m satisfaction.models`)
+models/*.onnx
+
+# Results and personal data: never commit these
+outputs/
+*.mp4
+*.avi
+*.mkv
+faces/
+timeline.csv
+identities.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
